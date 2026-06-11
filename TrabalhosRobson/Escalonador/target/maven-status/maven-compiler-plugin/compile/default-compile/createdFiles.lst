@@ -1,0 +1,11 @@
+escalonadores\SJF.class
+escalonadores\EDF.class
+task\Task.class
+Scheduler\Main.class
+Scheduler\Simulador.class
+escalonadores\SRTF.class
+escalonadores\FCFS.class
+util\utils.class
+escalonadores\roundRobin.class
+escalonadores\rateMonotonic.class
+util\JsonLoader.class
